@@ -23,7 +23,7 @@ dependencies {
   testImplementation(libs.kotest.datatest)
   testImplementation(libs.jazzer)
   testImplementation(libs.slf4j)
-  testImplementation("org.lmdbjava:lmdbjava:0.9.3")
+  testImplementation("org.lmdbjava:lmdbjava:0.9.4")
 }
 
 val sharedJvmArgs =
