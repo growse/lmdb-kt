@@ -13,7 +13,7 @@ repositories {
 
 dependencies {
   implementation(project(":"))
-  implementation("org.lmdbjava:lmdbjava:0.9.3")
+  implementation("org.lmdbjava:lmdbjava:0.9.4")
   implementation(libs.slf4j)
 }
 
